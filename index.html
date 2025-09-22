@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanap Nursery - Coming Soon</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background: #fdfdfd;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      justify-content: space-between;
+      text-align: center;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+
+    h2, p {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s forwards;
+    }
+
+    h2 {
+      font-size: 1.9rem;
+      margin-bottom: 15px;
+      padding-top: 20px;
+      color: #444;
+      animation-delay: 0.5s;
+    }
+
+    p:nth-of-type(1) {
+      font-size: 1.4rem;
+      margin: 5px 0;
+      color: #555;
+      animation-delay: 1s;
+    }
+
+    p:nth-of-type(2) {
+      font-size: 1.4rem;
+      margin: 5px 0;
+      color: #555;
+      animation-delay: 1.5s;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .image-box {
+      margin: 15px 0;
+      max-width: 700px;
+      width: 100%;
+    }
+
+    .image-box img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .social-icons {
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    .social-icons a {
+      text-decoration: none;
+      margin: 0 8px;
+      font-size: 1.7rem;
+      color: #2e7d32;
+      transition: transform 0.3s ease, color 0.3s ease;
+      border: 2px solid #2e7d32;
+      padding: 8px 12px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      animation: popIn 0.6s forwards;
+    }
+
+    .social-icons a:nth-child(1) { animation-delay: 2s; }
+    .social-icons a:nth-child(2) { animation-delay: 2.2s; }
+    .social-icons a:nth-child(3) { animation-delay: 2.4s; }
+    .social-icons a:nth-child(4) { animation-delay: 2.6s; }
+
+    .social-icons a:hover {
+      color: #fff;
+      background: #2e7d32;
+      transform: scale(1.2) rotate(10deg);
+    }
+
+    @keyframes popIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.5);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Responsive for tablets / small screens */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.3rem;
+      }
+      h2 {
+        font-size: 1.6rem;
+      }
+      p {
+        font-size: 1.1rem;
+      }
+      .image-box {
+        max-width: 500px;
+      }
+    }
+
+    /* Extra small screens (<350px) */
+    @media (max-width: 350px) {
+      body {
+        padding: 10px;
+      }
+      h1 {
+        font-size: 2.4rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+      }
+      p {
+        font-size: 0.9rem;
+      }
+      .image-box {
+        padding-top: 20px;
+        max-width: 290px;
+      }
+      .social-icons a {
+        font-size: 1.5rem;
+        padding: 8px 10px;
+        margin: 0 5px;
+      }
+    }
+    
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Sanap Nursery</h1>
+    <h2>COMING SOON | लवकरच येत आहोत</h2>
+    <p style="color:red;">“विश्वास शेतकऱ्यांच्या पिढ्यानपिढ्यांचा”</p>
+    <p>“Trusted by Farmers for Generations”</p>
+
+    <div class="image-box">
+      <img src="./coming soon (2).png" alt="Sanap Nursery">
+    </div>
+  </div>
+
+  <div class="social-icons">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+    <a href="#"><i class="fab fa-youtube"></i></a>
+  </div>
+ 
+</body>
+</html>
